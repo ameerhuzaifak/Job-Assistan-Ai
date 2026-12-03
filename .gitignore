@@ -1,0 +1,14 @@
+.env
+user_settings.json
+master_profile.json
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+jobs.db
+jobs.db-journal
+applications_log.csv
+browser_profile/
+output/
+*.log

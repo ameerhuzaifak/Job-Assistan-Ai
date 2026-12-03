@@ -1,0 +1,36 @@
+{
+  "job_sites": [
+    "linkedin",
+    "indeed",
+    "glassdoor",
+    "google",
+    "zip_recruiter"
+  ],
+  "job_titles": [
+    "AI Workflow Automation Specialist",
+    "API Integration Developer",
+    "Virtual Assistant",
+    "Closer",
+    "Sales Manager"
+  ],
+  "locations": [
+    "Multan",
+    "Lahore",
+    "Karachi",
+    "Rawalpindi"
+  ],
+  "is_remote": false,
+  "results_wanted": 20,
+  "hours_old": 180,
+  "country_indeed": "Pakistan",
+  "blacklisted_companies": [],
+  "blacklisted_keywords": [
+    "unpaid",
+    "commission only",
+    "security clearance required",
+    "ts/sci"
+  ],
+  "min_match_score": 7,
+  "auto_submit": false,
+  "max_applications_per_day": 20
+}

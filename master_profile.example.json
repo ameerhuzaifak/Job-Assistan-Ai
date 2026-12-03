@@ -1,0 +1,123 @@
+{
+  "personal_info": {
+    "first_name": "Alex",
+    "last_name": "Rivera",
+    "full_name": "Alex Rivera",
+    "email": "alex.rivera@example.com",
+    "phone": "+1-555-019-2834",
+    "location": "San Francisco, CA",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "United States",
+    "zip_code": "94105",
+    "linkedin": "https://www.linkedin.com/in/alex-rivera-dev",
+    "github": "https://github.com/alexrivera-dev",
+    "portfolio": "https://alexrivera.dev"
+  },
+  "work_authorization": {
+    "authorized_to_work_us": true,
+    "requires_sponsorship": false,
+    "visa_status": "US Citizen",
+    "willing_to_relocate": true,
+    "remote_preference": "Remote or Hybrid",
+    "earliest_start_date": "2 weeks notice"
+  },
+  "demographics": {
+    "gender": "Prefer not to answer",
+    "race_ethnicity": "Prefer not to answer",
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "I do not wish to answer"
+  },
+  "salary_expectations": {
+    "minimum_base": 140000,
+    "target_base": 165000,
+    "currency": "USD",
+    "period": "Annual",
+    "negotiable": true
+  },
+  "summary_variants": {
+    "backend": "Backend Software Engineer with 5+ years of experience building scalable Python microservices, distributed APIs, and cloud-native data pipelines on AWS and PostgreSQL.",
+    "ai_engineering": "Software & AI Engineer specializing in Python, LLM orchestration, RAG pipelines, and high-throughput backend systems in production.",
+    "fullstack": "Full-Stack Software Engineer experienced in Python (FastAPI/Django), TypeScript/React, and containerized cloud deployments."
+  },
+  "core_skills": [
+    "Python",
+    "FastAPI",
+    "Django",
+    "SQL",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "AWS (EC2, S3, Lambda, RDS)",
+    "REST APIs",
+    "GraphQL",
+    "TypeScript",
+    "React",
+    "CI/CD (GitHub Actions)",
+    "Playwright",
+    "Pytest",
+    "LLM Integration & Prompt Engineering",
+    "Git"
+  ],
+  "work_experience": [
+    {
+      "company": "Acme Cloud Systems",
+      "title": "Senior Backend Engineer",
+      "location": "San Francisco, CA (Hybrid)",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "bullets": [
+        "Architected and scaled Python (FastAPI) microservices handling 12M+ daily API requests with 99.98% uptime and p95 latency under 85ms.",
+        "Redesigned PostgreSQL indexing and Redis caching layer, cutting database query latency by 47% and reducing monthly AWS RDS spend by $4,200.",
+        "Built an internal LLM-powered document extraction and validation pipeline using structured JSON outputs, reducing manual QA review hours by 65%.",
+        "Led CI/CD standardization with GitHub Actions, Docker, and Pytest, increasing automated test coverage from 54% to 89%."
+      ]
+    },
+    {
+      "company": "Northstar Fintech",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "start_date": "2020-06",
+      "end_date": "2023-02",
+      "bullets": [
+        "Developed resilient REST APIs and asynchronous task workers in Python and Celery processing $18M+ in monthly partner settlements.",
+        "Implemented automated end-to-end regression suites with Playwright and Pytest, catching 30+ critical checkout defects prior to release.",
+        "Collaborated with product and data teams to migrate legacy batch ETL scripts to AWS Lambda and S3, reducing nightly runtime from 3 hours to 22 minutes.",
+        "Authored technical design docs and mentored 2 junior engineers through weekly code reviews."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "OpenQuery RAG Assistant",
+      "role": "Creator",
+      "tech_stack": ["Python", "FastAPI", "PostgreSQL (pgvector)", "Gemini API", "Docker"],
+      "url": "https://github.com/alexrivera-dev/openquery-rag",
+      "bullets": [
+        "Built a citation-grounded document Q&A engine indexing 50,000+ technical markdown pages using vector similarity search and strict Pydantic output validation.",
+        "Containerized the full stack with Docker Compose and achieved sub-1.2s end-to-end query response times."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Davis",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020-05",
+      "gpa": "3.7 / 4.0",
+      "highlights": [
+        "Relevant Coursework: Distributed Systems, Database Architecture, Algorithms, Machine Learning"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer - Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2023-08",
+      "credential_id": "AWS-DEV-000000"
+    }
+  ]
+}
